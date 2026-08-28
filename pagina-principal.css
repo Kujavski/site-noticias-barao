@@ -20,7 +20,7 @@ body {
     height: 100vh;
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: column;
 }
 
 .cabecalho {
@@ -33,9 +33,13 @@ body {
 .menu {
     width: 100%;
     height: 100px;
-    display: flex;
     justify-content: space-between;
-    align-items: center;
+    
+}
+.org{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
 }
 
 #logo {
